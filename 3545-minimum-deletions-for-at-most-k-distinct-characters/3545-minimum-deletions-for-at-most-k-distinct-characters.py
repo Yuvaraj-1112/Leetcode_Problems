@@ -1,5 +1,3 @@
-from collections import defaultdict
-
 class Solution:
     def minDeletion(self, s: str, k: int) -> int:
         freq = defaultdict(int)
