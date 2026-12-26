@@ -1,12 +1,14 @@
 class Solution:
     def toggleLightBulbs(self, bulbs: list[int]) -> list[int]:
 
-        freq = Counter(bulbs)
-        res = []
+        toggle = set()
 
-        for key,value in freq.items():
-            if value % 2 != 0:
-                res.append(key)
+        for bulb in bulbs:
+            if bulb in toggle:
+                toggle.remove(bulb)
 
-        return sorted(res)
+            else:
+                toggle.add(bulb)
+
+        return sorted(toggle)
         
